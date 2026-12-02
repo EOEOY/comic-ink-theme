@@ -1,8 +1,10 @@
 # Comic Ink Theme
 
-[中文](README_CN.md) | English
+[中文](README.md) | English
 
 A manga/comic-panel sample built on DiceFrame's v3 full theme contract: bold ink outlines, offset panel shadows, halftone dots and speed lines, with serialized copy overrides and whitelisted region reordering. No external artwork; everything is original CSS/SVG.
+
+> Requires DiceFrame **4.0.0** or newer (v3 full theme contract).
 
 ## Capabilities
 
